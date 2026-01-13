@@ -12,7 +12,7 @@
 tasks_to_do = []
 completed_tasks = []
 
-with open('tasks_to_do.txt') as f:
+with open("tasks_to_do.txt") as f:
     for line in f:
         line = line.strip()
         tasks_to_do.append(line)
@@ -21,7 +21,6 @@ print("\nTo-do List Menu: ")
 print(
     f"1. View Tasks\n2. Add a Task\n3. Mark a task as complete\n4. Remove a task\n5. View completed tasks\n6. Save to-do list\n7. exit"
 )
-
 
 
 while True:
